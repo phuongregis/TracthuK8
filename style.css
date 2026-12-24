@@ -1,0 +1,184 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #edf2f7;
+  color: #263445;
+  padding: 25px 15px;
+}
+
+.container {
+  max-width: 850px;
+  margin: auto;
+  padding: 30px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px #00000015;
+}
+
+h1 {
+  text-align: center;
+  color: #123d68;
+  font-size: 27px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #718096;
+  margin: 12px 0 25px;
+}
+
+.clock {
+  background: #123d68;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+.clock h2 {
+  font-size: 38px;
+  margin: 12px;
+  letter-spacing: 3px;
+}
+
+#today {
+  font-size: 13px;
+}
+
+.dashboard {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.item {
+  text-align: center;
+  padding: 25px 10px;
+  background: #edf4fa;
+  border-radius: 12px;
+}
+
+.item p {
+  font-size: 13px;
+  color: #52677d;
+  margin-bottom: 15px;
+}
+
+.item h2 {
+  color: #1261a0;
+  font-size: 28px;
+}
+
+.item span {
+  display: block;
+  margin-top: 10px;
+  color: #16834d;
+}
+
+.settings {
+  margin: 25px 0;
+}
+
+.settings label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.settings input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+  font-size: 18px;
+}
+
+.status {
+  text-align: center;
+  margin: 20px;
+}
+
+#status {
+  color: #16834d;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+button {
+  padding: 13px 20px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#startBtn {
+  background: #16834d;
+}
+#pauseBtn {
+  background: #d99b24;
+}
+#resetBtn {
+  background: #d64545;
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.formula {
+  margin-top: 30px;
+  padding: 20px;
+  background: #f3f6fa;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.formula h3 {
+  color: #123d68;
+  margin-bottom: 15px;
+}
+
+.formula p {
+  margin: 10px;
+}
+
+.formula p:first-of-type {
+  color: #16834d;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+footer {
+  margin-top: 25px;
+  text-align: center;
+  color: #718096;
+  font-size: 13px;
+}
+
+@media (max-width: 550px) {
+  .dashboard {
+    grid-template-columns: 1fr;
+  }
+
+  .clock h2 {
+    font-size: 28px;
+  }
+
+  .container {
+    padding: 20px;
+  }
+}
